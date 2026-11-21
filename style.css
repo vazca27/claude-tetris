@@ -209,6 +209,39 @@ kbd {
   background: var(--accent-hover);
 }
 
+/* ---- Skins: ajustes de fondo del tablero ---- */
+[data-skin="neon"] {
+  --board-bg: #000;
+  --grid: #14141f;
+}
+
+[data-skin="pastel"] {
+  --board-bg: #fdf6ff;
+  --grid: #efe3f5;
+}
+
+/* ---- Barra superior ---- */
+.toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+#skin-select {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#skin-select option {
+  background: var(--board-bg);
+  color: var(--text);
+}
+
 /* ---- Toggle de tema ---- */
 #theme-toggle {
   background: transparent;
