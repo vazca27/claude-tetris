@@ -227,3 +227,102 @@ kbd {
   background: var(--accent);
   color: var(--accent-contrast);
 }
+
+/* ---- Records ---- */
+#overlay-title.neutral { color: var(--accent); }
+
+#name-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+#name-form.hidden, #records.hidden, #reset-records-btn.hidden { display: none; }
+
+#name-label {
+  font-size: 12px;
+  color: var(--text);
+}
+
+.name-row { display: flex; gap: 6px; }
+
+#name-input {
+  width: 130px;
+  padding: 6px 8px;
+  font-size: 14px;
+  font-family: 'Courier New', Courier, monospace;
+  background: var(--board-bg);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  user-select: text;
+}
+
+#save-btn {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#records {
+  width: 230px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+#records-list {
+  list-style: none;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+#records-list li {
+  display: flex;
+  gap: 8px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--muted);
+}
+
+#records-list li .pos { width: 14px; }
+#records-list li .rname { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#records-list li.empty { opacity: 0.5; }
+#records-list li.highlight {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+}
+
+#records-stats {
+  list-style: none;
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+#records-stats b { color: var(--accent); font-family: 'Courier New', Courier, monospace; }
+#records-stats li.new b::after { content: ' ¡nuevo!'; color: var(--danger); }
+
+#reset-records-btn {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+#reset-records-btn:hover { color: var(--danger); border-color: var(--danger); }
